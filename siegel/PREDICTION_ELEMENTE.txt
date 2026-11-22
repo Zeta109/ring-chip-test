@@ -1,0 +1,20 @@
+VORAB FESTGESCHRIEBEN, VOR DEM NACHSCHLAGEN DER WERTE — 22.11.2026
+
+Grundlage: cos(theta) = (w-2)/(w+3), Gewicht w am Knoten.
+Fuer die Chalkogen-Reihe O, S, Se, Te, Po gilt im Grenzfall schwerer Atome w -> 2, cos(theta) -> 0.
+
+V1. Bindungswinkel H2Te (Gasphase): theta = 90,0000 Grad (w=2, exakt aus der Formel)
+V2. Bindungswinkel H2Po (Gasphase): theta = 90,0000 Grad (w=2, exakt aus der Formel)
+V3. Isotopenfrequenzverhaeltnis nu3(H2S)/nu3(D2S): 1,392585
+    (aus 1/mH + (1-cos theta)/M_S im Verhaeltnis zu 1/mD + (1-cos theta)/M_S,
+    mH=1,00782503207 u, mD=2,01410177785 u, M_S=31,9720711744 u, cos theta=0)
+V4. Isotopenfrequenzverhaeltnis nu3(H2Se)/nu3(D2Se): 1,404962
+    (gleiche Formel, M_Se=79,9165218 u, cos theta=0)
+
+Pruefung: Abgleich gegen bereits veroeffentlichte NIST-Gasphasendaten, NACH dieser Festschreibung.
+Kein c, keine Zeitdilatation, keine Gravitationskonstante in der Messkette.
+
+NICHT in dieser Siegelung enthalten: BiH3. Grund: BiH3 ist ein XH3-Molekuel (pyramidal,
+drei Liganden), die Formel cos(theta)=(w-2)/(w+3) wurde hier nur fuer die gewinkelten
+XH2-Molekuele (zwei Liganden) hergeleitet und geprueft. Eine Uebertragung auf XH3 braucht
+zuerst eine eigene geometrische Herleitung, sonst waere der Vergleich nicht sauber.
