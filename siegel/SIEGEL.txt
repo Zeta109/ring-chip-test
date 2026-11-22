@@ -28,3 +28,8 @@ Gestempelt am 18.11.2026 um 23:17:05 Uhr GMT (19.11.2026 00:17:05 Berlin), Serie
    Ergebnis: Verification: OK
 2. OpenTimestamps (Bitcoin): PREDICTION_KNOTEN_STATIONEN.txt.alice.ots, .bob.ots, .finney.ots
 3. Git: Commit 22864d5, 18.11.2026 23:59:20 Uhr (Berlin).
+
+SIEGEL DER DATEI PREDICTION_ELEMENTE.txt
+SHA-256: 64e8f8654d448228259c21ffab3c0ef38ae619325d0eaa20c032fe8e244d46f8
+Git: Commit b298c6068553dd2b60d2b7ab6ae5080acf22c424, 22.11.2026 23:07:25 Uhr (Berlin).
+RFC 3161 / OpenTimestamps: von dieser Umgebung aus nicht erreichbar (Netzwerk-Sperre), noch nachzuholen ueber den Hilfs-Worker wie beim vorigen Mal.
