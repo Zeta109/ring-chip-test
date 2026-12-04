@@ -1,7 +1,15 @@
 # THE SPACE
-### Was der Raum weiß, bevor er sich bewegt
+### Was er weiß, bevor er sich bewegt
 
 **1.189 Computer auf der ganzen Welt haben unabhängig voneinander, ohne zentrale Steuerung, dasselbe Ergebnis geliefert. Neun Stunden lang. Keine Abweichung.**
+
+## Neu · 4. Dezember 2026
+
+**Zwei Wege, ein Treffpunkt: N = 36.** Aus der Form (ganzzahlige Frequenzen nur bei den Teilern 2, 3, 4, 6) und aus der Zahl (2√2 → 6 → 36) folgt dieselbe 36. Ein Blatt, jeder kann nachrechnen: [`blaetter/Basisblatt.pdf`](blaetter/Basisblatt.pdf)
+
+**Winkel und Frequenz aus einem Knotenhalt w:** cos ϑ = (w − 2)/(w + 3), ω² = 10/(w + 3). Bei w = 1/3 die Säule 3 (120°), bei w = 1 der Winkel 104,4775121859299238787710347991°, bei w = 2 die Säule 2 (90°). Rechnung, Grafiken und Simulation, Deutsch und Englisch: [`blaetter/Knotenhalt.pdf`](blaetter/Knotenhalt.pdf). Vorab eingetragen: `siegel/PREDICTION_BRENNEN.txt`, `siegel/PREDICTION_KNOTENHALT_STUFEN.txt`, `siegel/PREDICTION_KORRIDOR.txt`.
+
+---
 
 ## Das Ergebnis
 
