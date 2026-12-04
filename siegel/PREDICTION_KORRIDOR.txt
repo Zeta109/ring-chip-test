@@ -1,0 +1,9 @@
+PREDICTION_KORRIDOR · THE SPACE · 4. Dezember 2026, Berlin
+
+K1  Ring 36: lambda_k = 4 sin^2(pi k/36). k = 9 gibt lambda = 2 (Schicht 4, Saeule 2); k = 12 gibt lambda = 3 (Schicht 3, Saeule 3).
+K2  Der Knotenhalt w der Struktur 2+3 liegt im Band 1/3 <= w <= 2, begrenzt durch die zwei kleinsten ganzzahligen Frequenzen des Rings (lambda = 3 und 2).
+K3  Winkel der Struktur: 90 Grad <= theta <= 120 Grad; Frequenz: sqrt(2) <= omega <= sqrt(3); lambda zwischen 2 und 3.
+K4  Wasser: lambda = 5/2 = Mittel von 2 und 3, kein Ringwert. Platz k = (36/pi)*arcsin(omega/2) = 10,4477512185929923878771034799, zwischen 9 und 12.
+K5  Messzahl ohne Winkel: Quadrat des Frequenzverhaeltnisses der beiden Saeulen lambda_3/lambda_2 = 3/2 und Stufenwerte lambda = 3, 5/2, 2, 5/3 (w = 1/3, 1, 2, 3).
+K6  Bei w = 3 ist p = -1/3: der Anteil der Saeule 3 kehrt sein Vorzeichen um (Stufe ausserhalb des Bandes).
+K7  Anteile: lambda = 2 + p mit p = (4-2w)/(w+3) ist der Anteil der Saeule 3 und 1-p der der Saeule 2. Fordert man, dass keine Saeule einen negativen Anteil hat (0 <= p <= 1), folgt exakt 1/3 <= w <= 2, also 90 Grad <= theta <= 120 Grad. Ausserhalb: w < 1/3 gibt p > 1 (Anteil der Saeule 2 negativ; bei w = 0 theta = 131,8103148957785980658579167306 Grad, p = 4/3), w > 2 gibt p < 0 (Anteil der Saeule 3 negativ; w = 3: p = -1/3, theta = 80,4059 Grad).

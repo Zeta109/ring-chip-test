@@ -1,0 +1,11 @@
+PREDICTION_KNOTENHALT_STUFEN · THE SPACE · 4. Dezember 2026, Berlin
+Der Knotenhalt w ist das Gewicht des gemeinsamen Knotens gegenueber den uebrigen Ecken (Gesamtgewicht w+3). Ganzzahliges w = Zahl der Strukturen, die den Knoten besetzen.
+
+w = 0 (Knoten leer) : theta = 131.810314895778598065857916730578259531 Grad, omega = 1.825741858350553711523233
+w = 1/3 (Säule 3) : theta = 120.0 Grad, omega = 1.732050807568877293527446
+w = 1 : theta = 104.4775121859299238787710347991271660051 Grad, omega = 1.581138830084189665999447
+w = 2 : theta = 90.0 Grad, omega = 1.414213562373095048801689
+w = 3 : theta = 80.40593177313953855556147215930090913496 Grad, omega = 1.290994448735805628393088
+w = 4 : theta = 73.39845040097976602046354625474688410299 Grad, omega = 1.195228609334393639968817
+
+Aussage: Die Struktur selbst legt w nur auf den Stufen w = 1/3, 1, 2, 3, ... fest (Besetzung des Knotens). Werte dazwischen sind Teilbesetzung oder Kopplung und brauchen eine eigene Herleitung. Winkel von Molekuelen, die mit ganzzahligem w erzeugt werden: 104,4775 (w=1), 90 (w=2), 80,4059 (w=3).

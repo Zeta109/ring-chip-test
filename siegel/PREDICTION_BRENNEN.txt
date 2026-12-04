@@ -1,0 +1,12 @@
+PREDICTION_BRENNEN · THE SPACE · 4. Dezember 2026, Berlin
+Knotenhalt w: cos(theta) = (w-2)/(w+3); Frequenz: omega^2 = lambda = 2(1-cos theta) = 10/(w+3)
+
+S1  w = 2  ->  theta = 90 Grad exakt, omega = sqrt(2) = 1.41421356237309504880168872420969807856967187537694807317668
+S2  w = 1/3 ->  theta = 120 Grad exakt, omega = sqrt(3) = 1.73205080756887729352744634150587236694280525381038062805581
+S3  w = 1  ->  theta = 104.47751218592992387877103479912716600513159762455661647605 Grad, omega = sqrt(10)/2 = 1.58113883008418966599944677221635926685977756966260841342875
+S4  omega(w=1)^2 = (lambda_Saeule2 + lambda_Saeule3)/2 = (2+3)/2 = 5/2: der Startwert des Wassers enthaelt die Saeule 3.
+S5  Der Weg w von 1/3 ueber 1 nach 2 verbindet Saeule 3, Wasser, Saeule 2 stetig und umkehrbar (omega ist streng fallend in w).
+S6  H2S w = 1,823: theta = 92.1031786848, omega = 1.43992996351; H2Se w = 1,914: theta = 91.0027856342, omega = 1.42653497504
+S7  Phasenlauf Saeule2 - Mitte(omega(w)) - Saeule3, Kette, Rauschstart fest (Seed 1): kleinste Kopplung K_c fuer Einrasten, w = 1 / 1,25 / 1,5 / 1,75 / 2: 0,1615 / 0,1719 / 0,1863 / 0,1995 / 0,2118 (+-0,001); ohne Saeule 3: 0,0834 / 0,0598 / 0,0384 / 0,0197 / 0 (= (omega_Mitte - sqrt2)/2).
+S8  Vorausgesagte Aussage von Markus: Ohne Saeule 3 gibt es den Winkel 104,4775... nicht; die Saeule 2 ist das Fundament, an dem sich die Saeule 3 bedient. Pruefregel: der Startwert w=1 haengt an (2+3)/2 (S4); der Endpunkt w=2 (90 Grad, sqrt2) haengt an keiner Saeule 3.
+S9  Brennen, Zuordnung Wasserstoff = Paar, Wasser = 2+3 (Annahme): Aufwand auf dem Ring 36: Paar 9, Dreieck 24, Viereck 45, 2+3 = 43, 2 Wasserstoff + Sauerstoff = 27, 2 Wasser = 86; Doppelbelegung der gemeinsamen Ecken setzt w von 1 auf 2.
