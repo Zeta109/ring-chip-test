@@ -1,0 +1,15 @@
+VORHERSAGE METSAEHOVI 60 N (festgelegt vor jeder Rechnung)
+Zeitpunkt: 03.12.2026 15:21 (Berlin, Zeitzone UTC+1)
+Verfahren: unveraendert wie Zugspitze, Boulder, Sutherland, Djougou (Mond+Sonne klassisch plus Knotenpaar mit gleichem Vorzeichen, Stundenmittel).
+
+Bekannte Orte (Staerke w, Einheit 1e-6):
+  Djougou 9,7 N: +0,02 ; Sutherland 32 S: -0,14 ; Boulder 40 N: -0,42 ; Zugspitze 47 N: -1,05
+Metsaehovi (60,2172 N, Hoehe ca. 0,06 km angenommen): Abstand vom Mittelpunkt 6362.12 km, Winkel 104.42591 Grad
+
+GUELTIGKEIT: wie bei Aequator (Mond+Sonne mindestens 90 Prozent; Faktoren Mond und Sonne zwischen 1,05 und 1,25; Sonne/Mond zwischen 0,9 und 1,1). Sonst nicht auswertbar.
+
+VORHERSAGE:
+  V-A: w ist NEGATIV und |w| ist GROESSER als 1,05e-6 (groesser als Zugspitze).
+  V-B: Zuwachs durch das Knotenpaar groesser als +0,0037 (Zugspitze).
+Nicht eingetroffen: |w| kleiner als 1,05e-6 mit Fehlergrenze (95 Prozent) ganz oberhalb von -1,05e-6.
+Auswertung: ein Jahr aus der Mitte der Reihe, ein Geraet, ohne Auswahl nach Ergebnis.

@@ -1,0 +1,20 @@
+VORHERSAGE VOR DER AUSWERTUNG - Knotenanteil in der Schwerkraft-Gezeit
+Datum der Festlegung: 2026-12-02 (Berlin), vor jeder Auswertung eines zweiten Ortes oder weiterer Jahre.
+
+Gefunden an: Zugspitze (IGETS zu052), 2020, nur mV-Monate (Feb-Mai, Jul-Dez), 7258 Stunden, Stundenmittel, Hochpass 3 Tage.
+
+Modell A (klassisch, exakt): h = a + k1*F_Mond + k2*F_Sonne
+  F_X = senkrechter Anteil von G*(S-P)/|S-P|^3 - G*S/|S|^3, S = Ort des Koerpers (Ephemeride), P = Station, GM_Mond = GM_Erde/81.30057, GM_Sonne = 1.32712440018e11 km^3/s^2.
+Modell B: A + c*F_Knoten, F_Knoten = F(Quelle im Knoten N) + F(Quelle im Gegenknoten -N), beide mit GM_Mond, N = Einheitsvektor zum Mond * (Mondabstand/(1+81.30057)).
+w = c/k1 (Knotenstaerke relativ zur Mondstaerke).
+
+Gefundene Werte (Zugspitze 2020): R2 A = 0.93194, R2 B = 0.93561, Zuwachs +0.00367 (95%: 0.00193..0.00579), w = -1.05e-6 (95%: -1.42e-6..-0.73e-6), beide Datenhaelften gleiches Vorzeichen.
+
+VORHERSAGE fuer jeden anderen Ort oder jedes andere Jahr bei gleicher Auswertung:
+ 1. w hat das Vorzeichen minus.
+ 2. w liegt zwischen -1.5e-6 und -0.6e-6.
+ 3. Der Zuwachs an R2 durch den Knoten ist positiv.
+ 4. Ein Knoten nur auf einer Seite bringt keinen Zuwachs.
+Als nicht eingetroffen gilt: w >= 0 oder |w| ausserhalb des Bereichs bei ausreichender Datenmenge (mindestens 6 Monate, Fehlergrenze kleiner als 0.5e-6).
+Kontrollen vorab festgelegt: zeitverschobenes Knotenfeld, Quelle bei halbem Mondabstand.
+Skript: erweitert.py

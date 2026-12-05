@@ -1,0 +1,22 @@
+VORHERSAGE AEQUATOR (festgelegt vor jeder Rechnung)
+Zeitpunkt: 03.12.2026 15:07 (Berlin, Zeitzone UTC+1)
+Verfahren: unveraendert wie Zugspitze, Boulder, Sutherland (Skripte suther.py / boulder.py, 3-Tage-Median, Stundenmittel, Mond+Sonne klassisch plus Knotenpaar mit gleichem Vorzeichen).
+
+Bekannte Orte (Staerke w des Knotenrests, Einheit 1e-6, Abstand vom Erdmittelpunkt):
+  Sutherland 32 S: w = -0,14 ; Abstand 6373,83 km
+  Boulder 40 N:    w = -0,42 ; Abstand 6370,98 km
+  Zugspitze 47 N:  w = -1,05 ; Abstand 6369,55 km
+Neue Orte (Abstand vom Mittelpunkt, Winkel nach der Formel cos(theta) = (w-2)/(w+3)):
+  Djougou (9,74 N, Hoehe ca. 0,4 km angenommen): Abstand vom Mittelpunkt 6377.93 km, Winkel 104.51770 Grad
+  Cibinong (6,49 S, ca. 0,1 km angenommen): Abstand vom Mittelpunkt 6377.97 km, Winkel 104.51791 Grad
+  Hsinchu (24,79 N, ca. 0,1 km angenommen): Abstand vom Mittelpunkt 6374.50 km, Winkel 104.49784 Grad
+
+GUELTIGKEIT (sonst gilt der Ort als nicht auswertbar, wie Ny-Aalesund 2010):
+  G1: Mond und Sonne erklaeren mindestens 90 Prozent der Stundenschwankung.
+  G2: Faktor Mond und Faktor Sonne liegen beide zwischen 1,05 und 1,25, Sonne/Mond zwischen 0,9 und 1,1.
+
+VORHERSAGE (bei gueltigem Ort unter 26 Grad Breite):
+  V-A: Staerke |w| ist KLEINER als 0,14e-6 (kleiner als Sutherland), die Fehlergrenze (95 Prozent) reicht bis null oder ueber null.
+  V-B: Der Zuwachs des Bestimmtheitsmasses durch das Knotenpaar ist kleiner als +0,0004.
+  Nicht eingetroffen, wenn |w| groesser als 0,14e-6 mit Fehlergrenze ganz auf der negativen Seite UND Zuwachs groesser als +0,0004.
+Auswertung: je Ort ein Jahr, Jahresmitte der Messreihe, ohne Auswahl nach Ergebnis.
