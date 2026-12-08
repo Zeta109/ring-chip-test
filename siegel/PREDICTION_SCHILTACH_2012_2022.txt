@@ -1,0 +1,23 @@
+VORHERSAGE SCHILTACH (BFO, Netz II, Kanal LG2) JAHRE 2012 BIS 2022 - versiegelt vor dem Holen der Daten
+Datum der Versiegelung: 8. Dezember 2026 (Commit-Datum massgebend).
+Planetenwinkel je Jahr: kleinster Winkel zwischen Mondachse und Lotlinie, Station 48.32983 N, 8.32728 O, 589.4 m.
+Regel A (Schiltach, linear): w = -0.576 - 0.1102 * (Winkel - 19.65). Ankerpunkte: Mittel der Jahre 2023-2026 (-0.576 bei 19.65 Grad) und Schiltach 2017 (-1.54 bei 28.4 Grad).
+Regel B (Potenz): w = -35.21 * sin(Winkel)^4, Anker Strassburg 2015 (30 Grad, -2.25).
+Bereich je Jahr: von (kleinster Wert beider Regeln - 0.25) bis (groesster Wert beider Regeln + 0.25). w in 1e-6, Einheit wie in ERGEBNIS_BFO_2023_2026.txt.
+Zusatz (Struktur): fuer jedes Jahr gilt 1/3 <= |w| <= 2 (Grenzen Saeule 3 und Saeule 2 im Knotenhalt-Gesetz).
+
+Jahr  Winkel   Regel A   Regel B   Bereich
+2012  26.0   -1.28     -1.30     -1.55 bis -1.03
+2013  27.5   -1.44     -1.60     -1.85 bis -1.19
+2014  28.7   -1.57     -1.87     -2.12 bis -1.32
+2015  29.7   -1.68     -2.12     -2.37 bis -1.43
+2016  29.3   -1.64     -2.02     -2.27 bis -1.39
+2017  28.2   -1.52     -1.76     -2.01 bis -1.27
+2018  26.7   -1.35     -1.44     -1.69 bis -1.10
+2019  24.9   -1.15     -1.11     -1.40 bis -0.86
+2020  23.4   -0.99     -0.88     -1.24 bis -0.63
+2021  21.8   -0.81     -0.67     -1.06 bis -0.42
+2022  20.8   -0.70     -0.56     -0.95 bis -0.31
+
+Hinweis: 2017 ist Ankerjahr von Regel A (Schiltach 28.4 Grad) und zaehlt nicht als unabhaengige Pruefung.
+Pruefung: Auswertung mit auswertung_bfo.py, Daten BFO LG2 ab 2011-09-07. Skalenfaktor laut Stationsliste -4.1943E12 bis 2018-07-08, danach -4.19471E12 Zaehler je m/s**2; der Unterschied von 0.01 % bleibt unberuecksichtigt.

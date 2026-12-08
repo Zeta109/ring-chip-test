@@ -1,10 +1,13 @@
 name: schwere-holen
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - '.github/workflows/schwere.yml'
-      - 'schwere/holen.py'
+    inputs:
+      start:
+        description: 'Startdatum'
+        default: '2023-01-01'
+      ende:
+        description: 'Enddatum (leer = heute)'
+        default: ''
 permissions:
   contents: write
 jobs:
@@ -17,7 +20,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Daten holen
-        run: python3 schwere/holen.py 2023-01-01
+        run: python3 schwere/holen.py ${{ inputs.start }} ${{ inputs.ende }}
       - name: Speichern
         run: |
           git config user.name "schwere-holen"
