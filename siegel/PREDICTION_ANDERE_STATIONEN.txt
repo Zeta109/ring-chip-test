@@ -1,0 +1,24 @@
+VORHERSAGE ANDERE STATIONEN (Netz SG, Kanal LGZ, EarthScope) - versiegelt vor dem Holen der Daten
+Datum: 8. Dezember 2026 (Commit-Datum massgebend).
+Annahme: w haengt nur vom Planetenwinkel ab, nicht von der Station (Breite steckt im Winkel, berechnet aus Ort und Lot der Station).
+Fit an 15 Jahren Schiltach (BFO LG2, 2012-2026): Regel B (Potenz) w = -20.502 * sin(Winkel)^3.163 ; Regel A (linear) w = 2.4877 + -0.1564 * Winkel.
+Bereich je Station und Jahr: kleinster Wert beider Regeln - 0.40 bis groesster Wert beider Regeln + 0.40. w in 1e-6 (Verhaeltnis der Koeffizienten, massstabsfrei).
+Struktur-Zusatz: 1/3 <= |w| <= 2. Bei kleinen Winkeln (Yebes) sagen die Regeln etwas anderes voraus als der Zusatz; beides wird getrennt ausgewertet.
+
+Station Jahr Winkel  Regel A  Regel B  Bereich
+MEMB  2015  32.0   -2.52    -2.75    -3.15 bis -2.12
+MEMB  2016  31.7   -2.47    -2.68    -3.08 bis -2.07
+MEMB  2024  21.8   -0.92    -0.89    -1.32 bis -0.49
+RCHS  2015  31.6   -2.45    -2.65    -3.05 bis -2.05
+RCHS  2016  31.2   -2.39    -2.56    -2.96 bis -1.99
+RCHS  2024  21.4   -0.86    -0.84    -1.26 bis -0.44
+ST    2015  30.0   -2.20    -2.29    -2.69 bis -1.80
+ST    2016  29.6   -2.14    -2.20    -2.60 bis -1.74
+ST    2020  23.7   -1.22    -1.15    -1.62 bis -0.75
+YS    2015  21.9   -0.94    -0.91    -1.34 bis -0.51
+YS    2016  21.4   -0.86    -0.84    -1.26 bis -0.44
+YS    2020  15.6   0.05    -0.32    -0.72 bis 0.45
+YS    2024  11.7   0.66    -0.13    -0.53 bis 1.06
+
+Koordinaten (Breite, Laenge, Hoehe): MEMB 50.6092 6.0067 250; RCHS 50.155218 5.225627 227; ST 48.6217 7.6838 180; YS 40.5238 -3.0902 917.7
+Winkel: kleinster Winkel zwischen Mondachse und Lotlinie im Jahr (astropy, eingebaute Ephemeride).
