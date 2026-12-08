@@ -16,3 +16,13 @@ Zugspitze 2020 (IGETS zu052, 7258 Stunden), Wiederholung des Knotentests vom 2. 
 Roh (Messreihe und Modelle ungefiltert): klassisch R2 0.93194; plus Knoten 0.93561; w -1.05e-06; zeitverschobene Knotenfelder erreichen bis 0.00359 Zuwachs (Knoten 0.00367); halbe Knotenlage 0.93512.
 Gleich gefiltert (3-Tage-Median auf Messreihe und alle Modelle): klassisch R2 0.97783; plus Knoten 0.97785; Zuwachs 0.00003 (95 % 0.00000 bis 0.00013); w +7e-08 (95 % -3e-08 bis 1.8e-07); zeitverschobene Felder bis 0.00139, 74 % erreichen den Zuwachs des Knotens; Lage 0.5, 1.5, 3-fach und einzelner Knoten ohne Unterschied.
 Folgerung: Der Knotenanteil der bisherigen Auswertungen verschwindet, wenn Messreihe und Modelle gleich behandelt werden.
+
+Grundkontrolle (haertetest4.py): synthetische Reihe nur aus Mond und Sonne (Koeffizienten aus den echten Daten), ohne Knoten, dann wie die Messreihe hochpassgefiltert und mit dem bisherigen Verfahren (Modelle ungefiltert, Knotenregressor dazu) ausgewertet. Schiltach:
+Jahr  echte Daten w / Zuwachs R2      nur Mond+Sonne synthetisch w / Zuwachs R2
+2012  -1.66 / 0.00499                 -1.76 / 0.00557
+2015  -2.21 / 0.00581                 -2.39 / 0.00669
+2017  -1.56 / 0.00343                 -1.66 / 0.00392
+2020  -1.33 / 0.00459                 -1.36 / 0.00490
+2023  -0.66 / 0.00228                 -0.65 / 0.00227
+2025  -0.49 / 0.00147                 -0.48 / 0.00146
+Folgerung: Die bisher gemessenen w-Werte und ihre Ordnung nach dem Winkel entstehen aus Mond und Sonne allein durch die ungleiche Behandlung von Messreihe und Modellen.
