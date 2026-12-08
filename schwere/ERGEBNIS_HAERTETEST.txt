@@ -1,0 +1,13 @@
+Haertetest und Filterkontrolle, 8. Dezember 2026 (haertetest.py, haertetest2.py, haertetest3.py)
+Beobachtung: auswertung_bfo.py und auswertung_sg.py filtern die Messreihe mit dem 3-Tage-Hochpass (Median), die Modellreihen (Mond, Sonne, Knoten) aber nicht.
+Kontrolle: dieselbe Filterung auch auf die Modellreihen. Ergebnis Schiltach, Zuwachs R2 durch den Knoten und w:
+Jahr  Winkel  ungefiltert (bisher)       gleich gefiltert
+2015  29.5    0.00581   w -2.21          0.00008   w -0.25
+2023  19.9    0.00228   w -0.66          0.00001   w  0.04
+2012  25.6    (bisher w -1.66)           0.00000   w -0.01
+2017  28.4    (bisher w -1.56)           0.00009   w -0.24
+2020  23.3    (bisher w -1.33)           0.00002   w  0.08
+2025  19.4    (bisher w -0.49)           0.00000   w  0.00
+2016  29.2    (bisher w -2.21)           0.00012   w -0.30
+Verdrehte Knoten (ungefiltert): einzelner Knoten, Achse 90 Grad, Achse an der Sonne, zeitlich umgekehrt oder verschoben: Zuwachs nahe 0. Achse an der Erdachse: Zuwachs 0.00701 (2015) und 0.00505 (2023), groesser als der echte Knoten. Achse gespiegelt: 0.0033 und 0.0038. Abstand 0,5 N: 0.0036 und 0.0026.
+Gleich gefiltert: alle Varianten unter 0.0004.
