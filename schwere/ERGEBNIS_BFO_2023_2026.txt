@@ -1,0 +1,8 @@
+Auswertung der versiegelten Vorhersagen (PREDICTION_ZUKUNFT_2023_2029.txt, Commit e243ac9, 8. Dezember 2026) gegen die offene Reihe BFO LG2 (Netz II, EarthScope), Station Schiltach.
+Daten geholt am 8. Dezember 2026 nach der Versiegelung. Programm: auswertung_bfo.py (Stundenmittel, Hochpass 3 Tage, Ausreisser 4 Sigma, Fit Mond+Sonne+Knoten, Bootstrap 200 Ziehungen mit 72-h-Bloecken). w in 1e-6.
+Jahr   Winkel   Spanne            w        95%-Bereich        Zuwachs R2
+2023   19.9     -0.80 bis -0.20   -0.657   -0.908 bis -0.470  0.0023
+2024   19.5     -0.75 bis -0.15   -0.664   -0.943 bis -0.451  0.0025
+2025   19.4     -0.75 bis -0.15   -0.487   -0.681 bis -0.293  0.0015
+2026   19.8     -0.79 bis -0.19   -0.495   -0.714 bis -0.337  0.0015   (bis 7. Dezember)
+Hinweis: Die 2025-Reihe war als Stuetzpunkt (19.4 Grad, -0.44, Level 2 CORMIN bf056-2) in die Vorhersage eingegangen; derselbe Kanal liefert hier -0.487.
