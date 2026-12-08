@@ -1,0 +1,16 @@
+Versiegelt 2026-12-08, vor jedem Zugriff auf Strassburg-Daten der Jahre 2003-2005, 2007-2011, 2013, 2014, 2016, 2019-2024.
+Reihe: Strassburg C026 (st026), Level 2, Breite 48.6217 N, Laenge 7.6838 E, Hoehe 180 m. Methode: rechnung.py, Jahresreihe, w x1e-6.
+Stuetzpunkte (bereits gemessen, Strassburg): 19.8 Grad -0.45 (2006) ; 26.3 Grad -1.43 (2012) ; 26.9 Grad -1.43 (2018) ; 28.4 Grad -1.86 (2017) ; 30.0 Grad -2.25 (2015).
+Vorschrift: w = lineare Zwischenwerte zwischen den benachbarten Stuetzpunkten nach dem kleinsten Winkel Mondachse-Lot im Kalenderjahr; Spanne = Mitte +- 0.30 (unter 25 Grad) bzw. +- 0.25 (ab 25 Grad).
+Vorhersage:
+2008 (20.5 Grad): -0.86 bis -0.26   (Mitte -0.56)
+2010 (22.8 Grad): -1.20 bis -0.60   (Mitte -0.90)
+2011 (24.3 Grad): -1.43 bis -0.83   (Mitte -1.13)
+2013 (27.8 Grad): -1.94 bis -1.44   (Mitte -1.69)
+2014 (29.0 Grad): -2.26 bis -1.76   (Mitte -2.01)
+2016 (29.6 Grad): -2.40 bis -1.90   (Mitte -2.15)
+2019 (25.2 Grad): -1.51 bis -1.01   (Mitte -1.26)
+2020 (23.7 Grad): -1.34 bis -0.74   (Mitte -1.04)
+2022 (21.1 Grad): -0.95 bis -0.35   (Mitte -0.65)
+Ordnung: je groesser der Winkel, desto negativer w (2008 > 2010 > 2011 > 2019 > 2013 > 2014 > 2016).
+Widerlegung: Liegt w eines Jahres ausserhalb seiner Spanne, oder folgt w dem Jahr statt dem Winkel, ist die Winkel-Lesart fuer diese Reihe widerlegt.
