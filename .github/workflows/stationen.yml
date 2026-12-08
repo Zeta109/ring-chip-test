@@ -1,0 +1,26 @@
+name: stationen-liste
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  liste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Stationsliste Schwerekanaele holen
+        run: |
+          mkdir -p schwere
+          B="https://service.earthscope.org/fdsnws/station/1/query"
+          { echo "## channel=LG*"; curl -sS -m 120 "$B?channel=LG*&level=channel&format=text"; \
+            echo "## channel=LZ* sensor gravimeter? (HG*)"; curl -sS -m 120 "$B?channel=HG*&level=channel&format=text"; \
+            echo "## channel=BG*"; curl -sS -m 120 "$B?channel=BG*&level=channel&format=text"; } > schwere/stationen.txt || true
+      - name: Speichern
+        run: |
+          git config user.name "schwere-holen"
+          git config user.email "actions@users.noreply.github.com"
+          git add schwere/stationen.txt
+          git commit -m "Stationsliste Schwerekanaele" || echo nichts neu
+          git pull --rebase -q || true
+          git push
