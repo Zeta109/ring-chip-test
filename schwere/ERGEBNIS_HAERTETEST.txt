@@ -26,3 +26,8 @@ Jahr  echte Daten w / Zuwachs R2      nur Mond+Sonne synthetisch w / Zuwachs R2
 2023  -0.66 / 0.00228                 -0.65 / 0.00227
 2025  -0.49 / 0.00147                 -0.48 / 0.00146
 Folgerung: Die bisher gemessenen w-Werte und ihre Ordnung nach dem Winkel entstehen aus Mond und Sonne allein durch die ungleiche Behandlung von Messreihe und Modellen.
+
+Anteile der Knoten (anteile.py, Schiltach, Jahr 2023, Knotenpaar mit der Masse des jeweiligen Koerpers, je w = 1):
+Knoten Erde-Mond: im Mittel 4682 km vom Erdmittelpunkt. Feld RMS 9.25e7 nm/s2; davon nicht von der Form der Mond- und Sonnengezeit gedeckt 4.37e7 (47 %).
+Knoten Erde-Sonne: liegt 449 km vom Sonnenmittelpunkt. Feld RMS 358 nm/s2; nicht gedeckt 0.021 nm/s2 (6e-5 seines Feldes), 4.8e-10 des nicht gedeckten Teils des Mondknotens.
+Grenze aus Zugspitze 2020 mit gleich gefilterten Modellen: w = +0.07e-6, 95 % -0.03e-6 bis +0.18e-6 (Anteil der Mondmasse im Knoten).
