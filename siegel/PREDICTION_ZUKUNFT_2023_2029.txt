@@ -1,0 +1,23 @@
+Versiegelt 2026-12-08, vor jedem Zugriff auf Daten der Jahre 2023 bis 2029 dieser beiden Reihen.
+Methode: rechnung.py, Jahresreihe (volle Kalenderjahre), w x1e-6. Winkel = kleinster Winkel Mondachse-Lot im Kalenderjahr, gerechnet aus der Ephemeride (kein Messwert).
+Reihe A: Strassburg C026 (st026), Level 2, 48.6217 N, 7.6838 E, 180 m.
+Stuetzpunkte (gemessen): 19.8 Grad -0.45 (2006) ; 26.3 Grad -1.43 (2012) ; 26.9 Grad -1.43 (2018) ; 28.4 Grad -1.86 (2017) ; 30.0 Grad -2.25 (2015).
+2023 (20.1 Grad): -0.80 bis -0.20   (Mitte -0.50)
+2024 (19.8 Grad): -0.75 bis -0.15   (Mitte -0.45)
+2025 (19.8 Grad): -0.75 bis -0.15   (Mitte -0.45)
+2026 (20.1 Grad): -0.80 bis -0.20   (Mitte -0.50)
+2027 (20.8 Grad): -0.90 bis -0.30   (Mitte -0.60)
+2028 (21.9 Grad): -1.07 bis -0.47   (Mitte -0.77)
+2029 (23.3 Grad): -1.28 bis -0.68   (Mitte -0.98)
+Reihe B: Schiltach (bf056-2), Level 2, 48.32983 N, 8.32728 E, 589.4 m.
+Stuetzpunkte (gemessen): 19.4 Grad -0.44 (2025) ; 28.4 Grad -1.54 (2017).
+2023 (19.9 Grad): -0.80 bis -0.20   (Mitte -0.50)
+2024 (19.5 Grad): -0.75 bis -0.15   (Mitte -0.45)
+2025 (19.5 Grad): -0.75 bis -0.15   (Mitte -0.45)
+2026 (19.8 Grad): -0.79 bis -0.19   (Mitte -0.49)
+2027 (20.5 Grad): -0.87 bis -0.27   (Mitte -0.57)
+2028 (21.6 Grad): -1.01 bis -0.41   (Mitte -0.71)
+2029 (23.0 Grad): -1.18 bis -0.58   (Mitte -0.88)
+Vorschrift: lineare Zwischenwerte zwischen den Stuetzpunkten nach dem Winkel; Spanne = Mitte +- 0.30.
+Ordnung: w folgt dem Winkel, nicht dem Jahr. 2024 und 2025 (gleicher Winkel) muessen gleich sein innerhalb der Fehlergrenze.
+Widerlegung: Liegt w eines Jahres ausserhalb seiner Spanne, oder folgt w dem Jahr statt dem Winkel, ist die Winkel-Lesart fuer diese Reihe widerlegt.
