@@ -1,0 +1,13 @@
+VORHERSAGE VERHAELTNIS SAEULE 2 : SAEULE 3 - versiegelt vor der Pruefung
+Datum: 8. Dezember 2026 (Commit-Datum massgebend).
+
+Strukturseite (Knotenhalt-Gesetz cos(theta) = (w - 2)/(w + 3)): w = 2 bei 90 Grad (Saeule 2), w = 1/3 bei 120 Grad (Saeule 3). Verhaeltnis 2 : 1/3 = 6.
+
+Aussage: Fuer jede Station gilt fuer zwei beliebige Messjahre A und B, gemessen mit dem unveraenderten Verfahren (auswertung_bfo.py, auswertung_sg.py):
+  |w(A)| / |w(B)| <= 6.
+Die 6 wird erreicht, wenn das Jahr A den Winkel der Saeule 2 und das Jahr B den Winkel der Saeule 3 trifft, also bei den Enden des Bandes.
+Das Verhaeltnis kuerzt den unbekannten Massstab heraus; ein gemessenes w wird nicht in das Gesetz eingesetzt.
+
+Stand vor der Versiegelung (gemessen, jeweils groesster gegen kleinsten Winkel): Strassburg 2015 gegen 2006: 2.25 : 0.45 = 5.0; Schiltach 2015 gegen 2025: 2.21 : 0.49 = 4.5; Membach 2015 gegen Rochefort 2024 (verschiedene Stationen): 3.20 : 0.74 = 4.3.
+
+Pruefung: Schiltach 2033 und 2034 (naechstes Maximum des Winkels, etwa 29,7 Grad) gegen 2025 (19,4 Grad), sowie jede Station mit Messjahren bei kleinstem und bei groesstem Winkel.
