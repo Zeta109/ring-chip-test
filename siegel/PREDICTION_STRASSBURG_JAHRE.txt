@@ -1,0 +1,13 @@
+Versiegelt 2026-12-08, vor jedem Zugriff auf Strassburg-Daten der Jahre 2003-2005, 2007-2016, 2018-2024.
+Reihe: Strassburg C026 (st026), Level 2, Breite 48.6217 N, Laenge 7.6838 E, Hoehe 180 m.
+Kleinster Winkel Mondachse-Lot im Kalenderjahr (gerechnet aus der Ephemeride, kein Messwert):
+2008 20.5 | 2010 22.8 | 2011 24.3 | 2012 26.3 | 2013 27.8 | 2014 29.0 | 2015 30.0 | 2016 29.6 | 2018 26.9 | 2019 25.2 | 2020 23.7 | 2022 21.1
+Bekannte Reihen (nicht Teil des Tests): 2006 19.8 Grad w -0.45 ; 2017 28.8 Grad w -1.86 ; Schiltach 2025 19.4 Grad w -0.44 ; Schiltach 2017 28.4 Grad w -1.54.
+Vorhersage (w x1e-6, Mittel der Jahresreihe, Methode wie rechnung.py):
+2011 (24.3 Grad): -0.7 bis -1.5
+2012 (26.3 Grad): -1.0 bis -1.8
+2015 (30.0 Grad): -1.4 bis -2.4
+2019 (25.2 Grad): -0.8 bis -1.6
+2008 (20.5 Grad): -0.2 bis -0.8
+Ordnung: w(2015) <= w(2012) <= w(2011) <= w(2008). 2012 und 2018 (26.3 und 26.9 Grad, steigende und fallende Phase) muessen gleich sein innerhalb der Fehlergrenze.
+Widerlegung: Liegt w eines Jahres ausserhalb seiner Spanne, oder folgt w dem Jahr statt dem Winkel (2012 und 2018 verschieden), ist die Jahr-Winkel-Lesart widerlegt.
