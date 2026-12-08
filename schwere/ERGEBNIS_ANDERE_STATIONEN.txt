@@ -1,0 +1,15 @@
+Auswertung der versiegelten Vorhersage PREDICTION_ANDERE_STATIONEN.txt (SHA-256 b857baac44714c5d5b85667f90a608419392aa5c49c688fb7b1256e639654513, Commit 1b2b5f6, 8. Dezember 2026)
+Daten: EarthScope, Netz SG, Kanal LGZ, nach der Versiegelung geholt. Programm auswertung_sg.py. w in 1e-6, massstabsfrei.
+Station Jahr Winkel  gemessen  95%-Bereich      versiegelt        Ergebnis
+MEMB  2015  31.8   -3.198   -4.28 bis -2.26   -3.15 bis -2.12   ausserhalb (-0.05)
+MEMB  2016  31.5   -2.991   -4.11 bis -2.18   -3.08 bis -2.07   innen
+RCHS  2024  21.3   -0.743   -1.09 bis -0.49   -1.26 bis -0.44   innen
+ST    2015  29.8   -2.422   -3.16 bis -1.76   -2.69 bis -1.80   innen
+ST    2016  29.5   -1.237   -2.01 bis -0.61   -2.60 bis -1.74   ausserhalb (+0.50)
+ST    2020  23.5   -1.119   -1.62 bis -0.69   -1.62 bis -0.75   innen
+YS    2015  21.9   -0.567   -0.94 bis -0.32   -1.34 bis -0.51   innen
+YS    2016  21.6   -0.515   -0.80 bis -0.29   -1.26 bis -0.44   innen
+Ausgewertet 8 von 13 vorhergesagten Zeilen, davon innen: 6.
+Nicht auswertbar, weil bei EarthScope keine Daten liegen: RCHS 2015 und 2016, YS 2020 und 2024. MEMB 2024 nur bis April (Geraet bis 2024-04-22), nicht gewertet.
+Struktur-Zusatz |w| <= 2: Membach 2015 und 2016 messen 3.20 und 2.99; die 95%-Bereiche (2.26 bis 4.28 und 2.18 bis 4.11) schliessen 2 aus.
+Strassburg 2016: der Wert weicht von 2015 bei fast gleichem Winkel um 1.19 ab; die 95%-Bereiche ueberlappen nicht. Ursache offen.
