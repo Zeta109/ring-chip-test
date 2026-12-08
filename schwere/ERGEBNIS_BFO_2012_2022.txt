@@ -1,0 +1,18 @@
+Auswertung der versiegelten Vorhersage PREDICTION_SCHILTACH_2012_2022.txt (SHA-256 b52842434fb13909b264881355f107d77869a9398bc9df7f48ba3caa16d09968, Commit 3c2e780, 8. Dezember 2026)
+Daten BFO LG2 (Netz II, EarthScope), nach der Versiegelung geholt. w in 1e-6. Spalten: Jahr, Winkel, gemessenes w, 95%-Bereich, versiegelter Bereich, Ergebnis.
+
+2012  26.0  -1.663  -2.24 bis -1.19  -1.55 bis -1.03  ausserhalb (-0.11)
+2013  27.5  -1.835  -2.65 bis -1.13  -1.85 bis -1.19  innen
+2014  28.7  -1.992  -2.70 bis -1.48  -2.12 bis -1.32  innen
+2015  29.7  -2.212  -2.88 bis -1.62  -2.37 bis -1.43  innen
+2016  29.3  -2.214  -3.05 bis -1.69  -2.27 bis -1.39  innen
+2017  28.2  -1.559  -2.33 bis -0.92  -2.01 bis -1.27  innen (Ankerjahr, nicht unabhaengig)
+2018  26.7  -1.670  -2.26 bis -1.24  -1.69 bis -1.10  innen
+2019  24.9  -1.507  -1.98 bis -1.11  -1.40 bis -0.86  ausserhalb (-0.11)
+2020  23.4  -1.325  -1.83 bis -0.96  -1.24 bis -0.63  ausserhalb (-0.09)
+2021  21.8  -0.826  -1.22 bis -0.53  -1.06 bis -0.42  innen
+2022  20.8  -0.749  -1.02 bis -0.54  -0.95 bis -0.31  innen
+
+Unabhaengige Jahre: 10, davon im versiegelten Bereich: 7
+Rangkorrelation Winkel gegen |w|, 11 Jahre: 0.936 (p=2.2e-05)
+Struktur-Zusatz |w| <= 2: gemessen 2015 2.21, 2016 2.21; 95%-Bereiche 1.62 bis 2.88 und 1.69 bis 3.05 schliessen 2 ein. |w| >= 1/3: kleinster Wert 0.75.
