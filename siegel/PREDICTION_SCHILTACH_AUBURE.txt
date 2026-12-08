@@ -1,0 +1,8 @@
+Versiegelt vor der Rechnung, 8 Dez 2026.
+Schiltach SG-056 (48.3294 N, 589 m) und Aubure iGrav30 (48.2170 N, 1152 m), Jahr 2025, 1-min-Daten.
+Methode wie Wien/Conrad/Lhasa/Wuhan.
+Lesart Breite: beide Orte w ungefaehr -1.3e-6 (wie Wien -1.31, Conrad -1.44, Zugspitze -1.05...-1.17).
+Lesart Abstand: Schiltach etwa -1.2e-6, Aubure etwa -1.0e-6 (zwischen Wien und Zugspitze).
+Beide Lesarten liegen eng; entscheidend ist, ob beide Orte innerhalb der Grenzen von Wien/Conrad liegen.
+Nachtrag, ebenfalls vor der Rechnung: Strasbourg C026 (48.6217 N, 180 m), Jahr 2017.
+Lesart Breite: w ungefaehr -1.3e-6. Lesart Abstand: etwa -1.4e-6 (tiefster Ort der Gruppe, naechst Wien).

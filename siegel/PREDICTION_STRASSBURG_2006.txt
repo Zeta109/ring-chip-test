@@ -1,0 +1,7 @@
+Versiegelt 2026-12-08, vor Auswertung der Daten.
+Reihe: Strassburg C026 (st026), Jahr 2006, Breite 48.6217 N, Hoehe 180 m.
+Kleinster Winkel Mondachse-Lot im Messjahr: etwa 20 Grad (2017: 28.8 Grad, 2025-Lage: 19.4 Grad).
+Vorhersage Jahr-Winkel-Lesart: w = -0.4 bis -0.5 (x1e-6), nicht -1.4 bis -1.9.
+Vorhersage Ortslesart: w wie 2017, -1.4 bis -1.9.
+Entscheidung: w oberhalb -0.9 mit oberer Grenze unter -0.9 spricht fuer die Jahr-Winkel-Lesart; w unterhalb -1.2 fuer die Ortslesart.
+Auswertung: Stufe Level 2 (g_nofil) wo vorhanden, sonst ICET/APM-korrigierte Dateien; gleiche Methode wie st026 2017.

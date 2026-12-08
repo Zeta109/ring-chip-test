@@ -1,0 +1,6 @@
+Versiegelt vor der Rechnung, 8 Dez 2026.
+Lhasa OSG 057 (29.645 N, 3632.3 m) und Wuhan OSG 065 (30.5158 N, 89.3 m), Jahr 2017, Januar-Juni, 1-min-Daten.
+Methode wie Wien/Conrad (Knotenterm, 72-h-Bloecke, 200 Ziehungen).
+Lesart Breite: beide Orte w ungefaehr -0.1e-6 (Aequatorseite, naechst Djougou/Sutherland).
+Lesart Abstand: Lhasa w ungefaehr +0.8e-6, Wuhan w ungefaehr -0.9e-6.
+Entscheidung: Liegen beide nahe -0.1, gilt die Breite; unterscheiden sie sich in Vorzeichen/Groesse wie oben, gilt der Abstand.

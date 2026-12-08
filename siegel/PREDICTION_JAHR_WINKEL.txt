@@ -1,0 +1,7 @@
+Versiegelt vor der Rechnung, 8 Dez 2026.
+Beobachtung (nachtraeglich, nicht vorab): Schiltach und Aubure 2025 (kleinster Winkel Mondachse-Lot 19.4 Grad) w = -0.44 und -0.45;
+Wien 2001 (23.9), Conrad 2017 (27.8), Strasbourg 2017 (28.5 bis 28.8): w = -1.3 bis -1.5. Gleiche Breite um 48 Grad, verschiedenes Jahr.
+Vorhersage: w haengt am kleinsten Winkel des Messfensters (Mondknotenzyklus 18.6 Jahre), nicht allein an der Breite.
+1) Strasbourg C026, Jahr 2025 (kleinster Winkel etwa 20 Grad): w etwa -0.4 bis -0.5 (nicht -1.4).
+2) Schiltach SG-056 oder Aubure iGrav30, Jahr 2017 (kleinster Winkel etwa 28 Grad): w etwa -1.3 bis -1.5 (nicht -0.44).
+Entscheidend: Aendert sich w bei gleichem Ort zwischen 2017 und 2025 um den Faktor 3, gilt der Winkel. Bleibt w pro Ort gleich, gilt der Ort.
