@@ -1,0 +1,13 @@
+REGEL AUS DEN ZAHLEN 2 UND 3 FUER DIE MESSUNG  (9 Dez 2026, 01:35 Berlin, vor der Auswertung aller Jahre)
+
+Groesse: Verhaeltnis V = (Anteil Grad 3) / (Anteil Grad 2) der Gezeit an den Messdaten, bezogen auf die reine Rechnung (1 = Rechnung).
+Messung: BFO Schiltach 2012 bis 2025, alle Modelle und Daten gleich gefiltert (3-Tage-Median), Fehler aus 200 Wiederholungen in 72-Stunden-Bloecken, Jahre nach Gewicht 1/Fehler^2 zusammengefasst.
+
+Kandidaten aus 2 und 3 allein (festgelegt vor der Auswertung):
+ R1  V = 1        (beide Grade mit gleichem Gewicht, 2/2 und 3/3)
+ R2  V = 2/3      (Verhaeltnis der Linien 9 und 12, Saeule 2 zu Saeule 3)
+ R3  V = 3/2
+ R4  V = 4/3      (Linie 18 zu Linie 12: lambda 4 zu lambda 3)
+ R5  V = 3/4
+Vergleichswert der Erdelastizitaet (kein Kandidat): 0.926.
+Urteil: Ein Kandidat gilt als getroffen, wenn er im 95-%-Bereich des zusammengefassten V liegt.
